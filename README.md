@@ -20,7 +20,7 @@ Open your browser and navigate to http://localhost/starlink2/.
 Test Login Credentials
 To easily evaluate and test the different features of the platform, you can use the 
 following pre-configured test accounts (or register your own!).
-
+ 
 1. Admin Account (Platform Management)
 Use this account to approve vendors, manage payout requests, and view overall platform statistics.
 Email: 
